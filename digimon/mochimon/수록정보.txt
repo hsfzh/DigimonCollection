@@ -1,0 +1,7 @@
+모찌몬 (유년기 2)
+BE / Forest Guardians
+idle_01.png / idle_02.png
+https://humulos.com/digimon/vbbe/special/
+https://humulos.com/digimon/vbbe/list/
+idle_01.png https://humulos.com/digimon/images/dot/vbbe/mochi.gif
+idle_02.png https://humulos.com/digimon/images/dot/vbbe/frame2/mochi.gif

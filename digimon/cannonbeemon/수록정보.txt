@@ -1,0 +1,6 @@
+캐논벌몬 (완전체)
+BE / Forest Guardians (133-11)
+idle_01.png / idle_02.png
+https://humulos.com/digimon/vbbe/list/
+idle_01.png https://humulos.com/digimon/images/dot/vbbe/cannonbee.gif
+idle_02.png https://humulos.com/digimon/images/dot/vbbe/frame2/cannonbee.gif
