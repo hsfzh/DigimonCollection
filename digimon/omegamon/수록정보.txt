@@ -1,0 +1,6 @@
+오메가몬 (초궁극체)
+DiM / Agumon EX, Gabumon EX, Dinosaur Roar, Wolf Howl
+idle_01.png / idle_02.png
+https://humulos.com/digimon/vbdm/list/
+idle_01.png https://humulos.com/digimon/images/dot/vbdm/omega.gif
+idle_02.png https://humulos.com/digimon/images/dot/vbdm/frame2/omega.gif
