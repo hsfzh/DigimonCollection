@@ -74,11 +74,80 @@
         </section>
         <section class="gallery">
             <h2>어떤 디지몬이 기다리고 있을까?</h2>
-            <div class="team"><canvas data-sprite="18" data-id="agumon" width="72" height="72" role="img" aria-label="아구몬">아구몬</canvas><canvas data-sprite="19" data-id="gabumon" width="72" height="72" role="img" aria-label="가부몬">가부몬</canvas><canvas data-sprite="20" data-id="piyomon" width="72" height="72" role="img" aria-label="피요몬">피요몬</canvas><canvas data-sprite="21" data-id="tentomon" width="72" height="72" role="img" aria-label="텐타몬">텐타몬</canvas><canvas data-sprite="22" data-id="palmon" width="72" height="72" role="img" aria-label="팔몬">팔몬</canvas><canvas data-sprite="16" data-id="gomamon" width="72" height="72" role="img" aria-label="쉬라몬">쉬라몬</canvas><canvas data-sprite="23" data-id="patamon" width="72" height="72" role="img" aria-label="파닥몬">파닥몬</canvas><canvas data-sprite="17" data-id="plotmon" width="72" height="72" role="img" aria-label="플롯트몬">플롯트몬</canvas></div><a class="btn" href="sprites.html">사용된 도트 87종 보기
+            <div class="stage-picker" role="group" aria-label="진화 단계 선택">
+                <button type="button" aria-pressed="true">유년기 1</button>
+                <button type="button" aria-pressed="false">유년기 2</button>
+                <button type="button" aria-pressed="false">성장기</button>
+                <button type="button" aria-pressed="false">성숙기</button>
+                <button type="button" aria-pressed="false">완전체</button>
+                <button type="button" aria-pressed="false">궁극체</button>
+            </div>
+            <div class="team" role="group" aria-label="유년기 1">
+                <canvas data-sprite="0" data-id="poyomon" width="72" height="72" role="img" aria-label="포요몬">포요몬</canvas>
+                <canvas data-sprite="1" data-id="botamon" width="72" height="72" role="img" aria-label="깜몬">깜몬</canvas>
+                <canvas data-sprite="2" data-id="punimon" width="72" height="72" role="img" aria-label="푸니몬">푸니몬</canvas>
+                <canvas data-sprite="3" data-id="nyokimon" width="72" height="72" role="img" aria-label="새싹몬">새싹몬</canvas>
+                <canvas data-sprite="4" data-id="bubbmon" width="72" height="72" role="img" aria-label="뽀글몬">뽀글몬</canvas>
+                <canvas data-sprite="5" data-id="yuramon" width="72" height="72" role="img" aria-label="유라몬">유라몬</canvas>
+                <canvas data-sprite="6" data-id="pitchmon" width="72" height="72" role="img" aria-label="피치몬">피치몬</canvas>
+                <canvas data-sprite="7" data-id="yukimibotamon" width="72" height="72" role="img" aria-label="하얀몬">하얀몬</canvas>
+            </div>
+            <div class="team" role="group" aria-label="유년기 2" hidden>
+                <canvas data-sprite="8" data-id="nyaromon" width="72" height="72" role="img" aria-label="야옹몬">야옹몬</canvas>
+                <canvas data-sprite="9" data-id="tokomon" width="72" height="72" role="img" aria-label="토코몬">토코몬</canvas>
+                <canvas data-sprite="10" data-id="koromon" width="72" height="72" role="img" aria-label="코로몬">코로몬</canvas>
+                <canvas data-sprite="11" data-id="tsunomon" width="72" height="72" role="img" aria-label="뿔몬">뿔몬</canvas>
+                <canvas data-sprite="12" data-id="pyocomon" width="72" height="72" role="img" aria-label="어니몬">어니몬</canvas>
+                <canvas data-sprite="13" data-id="mochimon" width="72" height="72" role="img" aria-label="모찌몬">모찌몬</canvas>
+                <canvas data-sprite="14" data-id="tanemon" width="72" height="72" role="img" aria-label="시드몬">시드몬</canvas>
+                <canvas data-sprite="15" data-id="pukamon" width="72" height="72" role="img" aria-label="둥실몬">둥실몬</canvas>
+            </div>
+            <div class="team" role="group" aria-label="성장기" hidden>
+                <canvas data-sprite="16" data-id="gomamon" width="72" height="72" role="img" aria-label="쉬라몬">쉬라몬</canvas>
+                <canvas data-sprite="17" data-id="plotmon" width="72" height="72" role="img" aria-label="플롯트몬">플롯트몬</canvas>
+                <canvas data-sprite="18" data-id="agumon" width="72" height="72" role="img" aria-label="아구몬">아구몬</canvas>
+                <canvas data-sprite="19" data-id="gabumon" width="72" height="72" role="img" aria-label="가부몬">가부몬</canvas>
+                <canvas data-sprite="20" data-id="piyomon" width="72" height="72" role="img" aria-label="피요몬">피요몬</canvas>
+                <canvas data-sprite="21" data-id="tentomon" width="72" height="72" role="img" aria-label="텐타몬">텐타몬</canvas>
+                <canvas data-sprite="22" data-id="palmon" width="72" height="72" role="img" aria-label="팔몬">팔몬</canvas>
+                <canvas data-sprite="23" data-id="patamon" width="72" height="72" role="img" aria-label="파닥몬">파닥몬</canvas>
+            </div>
+            <div class="team" role="group" aria-label="성숙기" hidden>
+                <canvas data-sprite="24" data-id="greymon" width="72" height="72" role="img" aria-label="그레이몬">그레이몬</canvas>
+                <canvas data-sprite="25" data-id="geogreymon" width="72" height="72" role="img" aria-label="지오그레이몬">지오그레이몬</canvas>
+                <canvas data-sprite="26" data-id="garurumon" width="72" height="72" role="img" aria-label="가루몬">가루몬</canvas>
+                <canvas data-sprite="27" data-id="gaogamon" width="72" height="72" role="img" aria-label="가오가몬">가오가몬</canvas>
+                <canvas data-sprite="28" data-id="birdramon" width="72" height="72" role="img" aria-label="버드라몬">버드라몬</canvas>
+                <canvas data-sprite="29" data-id="aquilamon" width="72" height="72" role="img" aria-label="아큐라몬">아큐라몬</canvas>
+                <canvas data-sprite="30" data-id="ikkakumon" width="72" height="72" role="img" aria-label="원뿔몬">원뿔몬</canvas>
+                <canvas data-sprite="31" data-id="togemon" width="72" height="72" role="img" aria-label="니드몬">니드몬</canvas>
+            </div>
+            <div class="team" role="group" aria-label="완전체" hidden>
+                <canvas data-sprite="38" data-id="metalgreymon" width="72" height="72" role="img" aria-label="메탈그레이몬">메탈그레이몬</canvas>
+                <canvas data-sprite="39" data-id="megadramon" width="72" height="72" role="img" aria-label="메가드라몬">메가드라몬</canvas>
+                <canvas data-sprite="40" data-id="rizegreymon" width="72" height="72" role="img" aria-label="라이즈그레이몬">라이즈그레이몬</canvas>
+                <canvas data-sprite="41" data-id="weregarurumon" width="72" height="72" role="img" aria-label="워가루몬">워가루몬</canvas>
+                <canvas data-sprite="42" data-id="machgaogamon" width="72" height="72" role="img" aria-label="마하가오가몬">마하가오가몬</canvas>
+                <canvas data-sprite="43" data-id="garudamon" width="72" height="72" role="img" aria-label="가루다몬">가루다몬</canvas>
+                <canvas data-sprite="44" data-id="silphymon" width="72" height="72" role="img" aria-label="실피드몬">실피드몬</canvas>
+                <canvas data-sprite="45" data-id="yatagaramon" width="72" height="72" role="img" aria-label="야타가라몬">야타가라몬</canvas>
+            </div>
+            <div class="team" role="group" aria-label="궁극체" hidden>
+                <canvas data-sprite="56" data-id="wargreymon" width="72" height="72" role="img" aria-label="워그레이몬">워그레이몬</canvas>
+                <canvas data-sprite="57" data-id="blitzgreymon" width="72" height="72" role="img" aria-label="블리츠그레이몬">블리츠그레이몬</canvas>
+                <canvas data-sprite="58" data-id="mugendramon" width="72" height="72" role="img" aria-label="파워드라몬">파워드라몬</canvas>
+                <canvas data-sprite="59" data-id="shinegreymon" width="72" height="72" role="img" aria-label="샤인그레이몬">샤인그레이몬</canvas>
+                <canvas data-sprite="60" data-id="metalgarurumon" width="72" height="72" role="img" aria-label="메탈가루몬">메탈가루몬</canvas>
+                <canvas data-sprite="61" data-id="mercurymon" width="72" height="72" role="img" aria-label="메르크리몬">메르크리몬</canvas>
+                <canvas data-sprite="62" data-id="cresgarurumon" width="72" height="72" role="img" aria-label="크레스가루몬">크레스가루몬</canvas>
+                <canvas data-sprite="63" data-id="miragegaogamon" width="72" height="72" role="img" aria-label="미라쥬가오가몬">미라쥬가오가몬</canvas>
+            </div>
+            <a class="btn" href="sprites.html">사용된 도트 87종 보기
                 →</a>
         </section>
         <script src="assets/preview.js"></script>
         <script src="assets/partner.js"></script>
+        <script src="assets/gallery.js"></script>
     </main>
     <footer>
         <div class="wrap">
