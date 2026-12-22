@@ -115,9 +115,9 @@ h1{font-size:clamp(38px,9.8vw,52px);margin:14px 0}
 .actions{margin-top:20px;gap:8px}
 .btn{min-height:48px;font-size:14px;padding:0 12px}
 .hero{height:calc(300px + 105vw);background:linear-gradient(#07112270,var(--night) 310px),url(forest.png) left top/auto 480px no-repeat}
-.scene{top:auto;width:190%;left:-89%;height:105vw}
+.scene{--road:67%;top:auto;width:190%;left:50%;transform:translateX(calc(-1 * var(--road)));height:105vw}
 .scene:after{background:linear-gradient(var(--night),transparent 36%,transparent 84%,var(--night))}
-.ground,.switch{left:max(67%,calc(89vw + 120px))}
+.ground,.switch{left:var(--road)}
 .ground{width:60vw}
 .switch{top:81%}
 .feature{grid-template-columns:1fr;gap:38px;padding-block:58px}
