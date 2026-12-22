@@ -30,11 +30,6 @@ td a{color:var(--mint);text-decoration:underline}
 td:last-child{order:1;display:grid;place-items:center;width:100%;background:radial-gradient(ellipse at 50% 75%,#1b5269,transparent 66%);margin-bottom:10px}
 td canvas{display:block;margin:-16px 0 16px;width:144px;height:auto}
 .source{margin-top:8px;font-size:13px;color:#b7c8df}
-#sources{padding-bottom:56px;scroll-margin-top:125px}
-#sources h2{font-size:26px}
-#sources p,#sources li{font-size:16px;color:#ccd9ed;margin-bottom:12px}
-#sources ul{padding-left:20px}
-#sources a,.banner a{color:var(--mint);text-decoration:underline;text-underline-offset:4px}
 @media(max-width:740px){
 .banner{background:linear-gradient(90deg,#071122ed,#0c203b9c),url(forest.png) center/cover}
 .banner .wrap{padding-block:32px}
