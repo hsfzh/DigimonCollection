@@ -14,7 +14,6 @@ const partners = [
 ];
 const pet = document.querySelector('#pet');
 const ground = pet.closest('.ground');
-const toggle = document.querySelector('#play');
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
 let current = 0, frame = 1, timer;
 function draw() {
@@ -43,12 +42,9 @@ function animate(enabled) {
     frame = 3 - frame;
     draw();
   }, 500) : null;
-  toggle.textContent = enabled ? 'Ⅱ' : '▶';
-  toggle.setAttribute('aria-label', enabled ? '동작 일시정지' : '동작 재생');
 }
 document.querySelector('#prev').onclick = () => select(-1);
 document.querySelector('#next').onclick = () => select(1);
-toggle.onclick = () => animate(!timer);
 motion.onchange = () => animate(!motion.matches);
 draw();
 animate(!motion.matches);

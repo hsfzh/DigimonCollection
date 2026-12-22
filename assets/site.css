@@ -36,14 +36,13 @@ p{font-size:clamp(16px,1.32vw,20px);color:#b9c7da}
 .btn span{font:22px Arial}
 .primary{background:var(--orange);color:#131c29;border-color:transparent}
 .primary:hover{color:#101620;background:#ffbe73}
-.ground,.switch{position:absolute;transform:translateX(-50%)}
-.ground{left:66%;width:clamp(288px,26vw,432px);bottom:24%;aspect-ratio:1;pointer-events:none}
+.ground,.switch{position:absolute;left:66%;transform:translateX(-50%)}
+.ground{width:clamp(288px,26vw,432px);bottom:24%;aspect-ratio:1;pointer-events:none}
 .ground:before{content:"";position:absolute;left:50%;top:100%;transform:translate(-50%,-50%);width:calc(var(--foot-width,33.333%) + 5.556%);height:var(--shadow-height,5%);border-radius:50%;background:#42314d52;filter:blur(2px)}
 #pet{position:absolute;left:-6.944%;top:5.55556%;width:100%;height:100%;image-rendering:pixelated}
-.switch{left:50%;top:82%;border:1px solid #ffffff55;border-radius:32px;background:#101e3cef;box-shadow:0 5px 20px #08172d33;padding:3px 6px}
+.switch{top:82%;border:1px solid #ffffff55;border-radius:32px;background:#101e3cef;box-shadow:0 5px 20px #08172d33;padding:3px 6px}
 .switch button{font:26px/1 Arial;width:42px;height:40px}
 #name{width:80px;text-align:center;font-weight:bold}
-#play{font:bold 13px Arial;border-left:1px solid #ffffff38;height:24px;margin-left:4px}
 .feature{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center;padding-block:90px}
 #device{border-top:1px solid #ffffff17}
 h2{font-size:clamp(32px,3.3vw,54px);margin:16px 0 22px}
@@ -119,7 +118,7 @@ h1{font-size:clamp(38px,9.8vw,52px);margin:14px 0}
 .scene:after{background:linear-gradient(var(--night),transparent 36%,transparent 84%,var(--night))}
 .ground{left:var(--road);width:60vw}
 
-.switch{top:calc(100% - 19.95vw)}
+.switch{left:50%;top:calc(100% - 19.95vw)}
 .feature{grid-template-columns:1fr;gap:38px;padding-block:58px}
 .reverse figure{order:0}
 .team{grid-template-columns:repeat(4,1fr)}
