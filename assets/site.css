@@ -1,0 +1,121 @@
+*{box-sizing:border-box}
+:root{--mint:#61f3c3;--night:#071122;--orange:#ffa343}
+body{margin:0;color:#f7fbff;background:var(--night);font:16px/1.72 "Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;letter-spacing:-.035em;word-break:keep-all}
+a{color:inherit;text-decoration:none}
+button{cursor:pointer;font:inherit;color:inherit;border:0;background:none}
+a:hover,button:hover{color:var(--mint)}
+:focus-visible{outline:3px solid #ea871d;outline-offset:4px}
+.wrap{width:min(86%,1180px);margin:auto}
+header,footer{background:#070f20}
+header{border-bottom:1px solid #ffffff14}
+.bar,.logo,nav,.dots,.actions,.btn,.status,.switch,.links{display:flex;align-items:center}
+.bar{height:80px;justify-content:space-between}
+.logo{font-size:23px;font-weight:900;gap:10px;letter-spacing:-.06em}
+nav{gap:clamp(26px,4vw,60px);font-weight:600;color:#d8e1ef}
+nav [aria-current]{color:var(--mint)}
+.dots,.btn{border:1px solid #ffffff42;gap:12px;border-radius:12px;font-weight:700;background:#0d1c32a6;justify-content:center}
+.dots{font-size:14px;padding:9px 17px}
+i{width:6px;height:6px;background:var(--mint);box-shadow:8px 0 var(--mint),0 8px var(--mint),8px 8px var(--mint);margin:-8px 8px 0 0}
+.hero{position:relative;isolation:isolate;height:clamp(600px,47vw,780px);overflow:hidden}
+.scene,.scene:after{position:absolute;inset:0;z-index:-1}
+.scene{background:url(night.png) center/100% 100%;image-rendering:pixelated}
+.scene:after{content:"";background:linear-gradient(90deg,#060f20ef,#060f20bd 29%,transparent 63%),linear-gradient(0deg,var(--night),transparent 14%)}
+.intro{height:100%;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding-bottom:2%;pointer-events:none}
+.intro>*{pointer-events:auto}
+.status,small{color:var(--mint);font-weight:700;font-size:14px;letter-spacing:.04em}
+.status{gap:9px;border:1px solid #5efac846;border-radius:30px;padding:5px 14px;background:#0c353b99;font-size:13px}
+.status b{width:7px;height:7px;background:var(--mint);box-shadow:0 0 10px var(--mint);border-radius:50%}
+h1,h2,h3,p,figure{margin:0}
+h1,h2{line-height:1.22;letter-spacing:-.065em;font-weight:900}
+h1{font-size:clamp(49px,5.1vw,82px);margin:22px 0}
+em{font-style:normal;color:var(--mint)}
+p{font-size:clamp(16px,1.32vw,20px);color:#b9c7da}
+.intro p{color:#cfdaeb}
+.actions{gap:14px;margin-top:34px}
+.btn{min-height:56px;padding:0 24px;gap:18px}
+.btn span{font:22px Arial}
+.primary{background:var(--orange);color:#131c29;border-color:transparent}
+.primary:hover{color:#101620;background:#ffbe73}
+.ground,.switch{position:absolute;left:73%;transform:translateX(-50%)}
+.ground{width:clamp(288px,29vw,480px);bottom:28%;aspect-ratio:1;pointer-events:none}
+.ground:before{content:"";position:absolute;left:27%;right:27%;bottom:-1%;height:5%;border-radius:50%;background:#01292ba6}
+#pet{position:relative;top:5.55%;width:100%}
+.switch{top:80%;border:1px solid #ffffff35;border-radius:32px;background:#08172ddd;padding:3px 6px}
+.switch button{font:26px/1 Arial;width:42px;height:40px}
+#name{width:80px;text-align:center;font-weight:bold}
+#play{font:bold 13px Arial;border-left:1px solid #ffffff38;height:24px;margin-left:4px}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center;padding-block:90px}
+#device{border-top:1px solid #ffffff17}
+h2{font-size:clamp(32px,3.3vw,54px);margin:16px 0 22px}
+.feature p+p,strong{display:block;margin-top:16px}
+strong{color:var(--mint)}
+figure{text-align:center;position:relative}
+figure img{width:100%;border-radius:18px;display:block}
+.model{background:radial-gradient(#25496488,transparent 68%),radial-gradient(#284460 1px,transparent 1px) center/18px 18px;border-radius:25px}
+.device-face{position:relative;margin-right:32px}
+.measure{position:absolute;display:flex;align-items:center;gap:10px;color:var(--mint);font-size:14px;font-weight:700;white-space:nowrap;letter-spacing:0}
+.measure::before,.measure::after{content:"";flex:1;block-size:12px;border-inline-start:1px solid currentColor;background:linear-gradient(currentColor,currentColor) center/100% 1px no-repeat}
+.measure::after{border-inline-start:0;border-inline-end:1px solid currentColor}
+.horizontal{left:4.6%;right:5%;top:100%}
+.vertical{writing-mode:vertical-rl;text-orientation:sideways;top:7%;bottom:7.5%;left:100%}
+.vertical::before,.vertical::after{background-size:1px 100%}
+.model figcaption{margin:36px 32px 0 0;color:#bac9df;font-size:13px}
+/* 1329 × 1183 원본에서 화면 중심은 (648, 581), 가로 지름은 480px */
+.lcd{position:absolute;left:48.76%;top:49.11%;transform:translate(-50%,-50%);width:36.11%;aspect-ratio:1;border-radius:50%;background:#000 url(ring.svg) center/100%;display:grid;place-items:center;overflow:hidden}
+.meadow{width:71.33%;aspect-ratio:1;background:url(meadow.png) center/cover;overflow:hidden;outline:1px solid #08090a}
+.meadow img{border-radius:0;image-rendering:pixelated;transform:translateY(-9%) scale(.82)}
+figure a{display:block;cursor:zoom-in}
+.phones{display:flex;justify-content:center;gap:5%}
+.phones a{width:min(46%,216px)}
+.phones img{aspect-ratio:9/20;border:4px solid #152234;border-radius:clamp(15px,2vw,28px);box-shadow:0 15px 35px #11223b23}
+.phones a+ a{margin-top:30px}
+.light,article{background:#f5f8fc;color:#11223b}
+.light p,article p{color:#445673}
+.light small,article a,.light a:not(.btn){color:#00735e}
+.reverse figure{order:-1}
+.feature .btn{display:inline-flex;margin-top:26px}
+.gallery{text-align:center;padding:72px 5%;background:#0d2037}
+.team{display:grid;grid-template-columns:repeat(8,1fr);max-width:880px;margin:0 auto 42px}
+.team img{width:100%;image-rendering:pixelated}
+.gallery .btn{display:inline-flex}
+footer{padding:44px 0}
+.links{gap:12px 28px;flex-wrap:wrap;font-size:15px;font-weight:bold}
+footer p{margin-top:18px;font-size:14px}
+article{padding:70px 7%;min-height:72vh}
+.copy{max-width:720px;margin:auto}
+.copy h1{font-size:clamp(32px,5vw,48px)}
+.copy h2{font-size:24px;margin:44px 0 12px}
+.copy p{font-size:17px;margin-bottom:14px;overflow-wrap:anywhere}
+.copy a,.light .links a{text-decoration:underline;text-underline-offset:4px}
+.copy a:hover,.light .links a:hover{color:#aa4c00}
+.copy .links,.light .links{margin:24px 0}
+.copy figure{margin:34px 0}
+@media(max-width:900px){
+.wrap{width:90%}
+.bar{height:auto;flex-wrap:wrap;padding:14px 0}
+nav{order:3;width:100%;justify-content:space-between;gap:4px;margin-top:12px;font-size:clamp(12px,3.8vw,15px)}
+.btn{padding:0 15px;gap:9px;font-size:15px}
+.feature{gap:5%}
+}
+@media(max-width:740px){
+.logo{font-size:19px;gap:6px}
+.logo img{width:32px;height:32px}
+.dots{padding:7px 11px;font-size:13px}
+.intro{justify-content:flex-start;align-items:center;text-align:center;padding-top:34px}
+h1{font-size:clamp(38px,9.8vw,52px);margin:14px 0}
+.intro p{font-size:clamp(13px,3.6vw,16px)}
+.actions{margin-top:20px;gap:8px}
+.btn{min-height:48px;font-size:14px;padding:0 12px}
+.hero{height:calc(365px + 85vw)}
+.scene{top:auto;width:190%;left:-89%;height:85vw}
+.scene:after{background:linear-gradient(var(--night),transparent 39%,transparent 87%,var(--night))}
+.ground{width:66vw}
+.switch{top:79%}
+.feature{grid-template-columns:1fr;gap:38px;padding-block:58px}
+.reverse figure{order:0}
+.team{grid-template-columns:repeat(4,1fr)}
+.gallery h2{font-size:26px}
+article{padding:40px 5%}
+.links{font-size:14px;column-gap:16px}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
