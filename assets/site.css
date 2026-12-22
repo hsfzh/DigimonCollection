@@ -74,18 +74,14 @@ figure a{display:block;cursor:zoom-in}
 .reverse figure{order:-1}
 .feature .btn{display:inline-flex;margin-top:26px}
 .gallery{text-align:center;padding:72px 5%;background:#0d2037}
-.slides{max-width:880px;margin:30px auto 0;touch-action:pan-y pinch-zoom;user-select:none;cursor:grab;overflow:hidden}
+.slides{display:grid;grid-template-columns:minmax(0,1fr);max-width:880px;margin:30px auto 0;touch-action:pan-y pinch-zoom;user-select:none;cursor:grab;overflow:hidden}
 .slides:active{cursor:grabbing}
 .slide-dots{display:flex;justify-content:center;margin:10px auto 24px}
 .slide-dots button{display:grid;place-items:center;width:28px;height:40px;padding:0;border-radius:12px}
 .slide-dots button::before{content:"";width:10px;height:10px;border:1.5px solid white;border-radius:50%}
 .slide-dots [aria-pressed=true]::before{background:white}
 .team[hidden]{display:none}
-@media(prefers-reduced-motion:no-preference){
-.team{animation:team-enter .35s ease-out}
-@keyframes team-enter{from{transform:translateX(var(--enter, 32px));opacity:0}}
-}
-.team{display:grid;grid-template-columns:repeat(8,1fr)}
+.team{grid-area:1/1;min-width:0;display:grid;grid-template-columns:repeat(8,1fr)}
 .team canvas{width:100%;height:auto}
 canvas[data-sprite]{image-rendering:pixelated;user-select:none;-webkit-touch-callout:none}
 .gallery .btn{display:inline-flex}
