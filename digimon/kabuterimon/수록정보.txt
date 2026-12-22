@@ -1,7 +1,0 @@
-캅테리몬 (성숙기)
-BE / Forest Guardians
-idle_01.png / idle_02.png
-https://humulos.com/digimon/vbbe/special/
-https://humulos.com/digimon/vbbe/list/
-idle_01.png https://humulos.com/digimon/images/dot/vbbe/kabuteri.gif
-idle_02.png https://humulos.com/digimon/images/dot/vbbe/frame2/kabuteri.gif

@@ -1,7 +1,0 @@
-어니몬 (유년기 2)
-BE / Holy Wings
-idle_01.png / idle_02.png
-https://humulos.com/digimon/vbbe/special/
-https://humulos.com/digimon/vbbe/list/
-idle_01.png https://humulos.com/digimon/images/dot/vbbe/pyoco.gif
-idle_02.png https://humulos.com/digimon/images/dot/vbbe/frame2/pyoco.gif

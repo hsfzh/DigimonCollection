@@ -9,3 +9,7 @@ AGENTS.md
 AGENTS.override.md
 CLAUDE.md
 .github/copilot-instructions.md
+
+# 공개용 시트 생성에 쓰는 로컬 원본
+/digimon/
+/original-assets/

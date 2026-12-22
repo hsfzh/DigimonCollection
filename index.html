@@ -5,6 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>디지바이스 프로젝트 · 디지워크</title>
+<meta name="robots" content="noimageindex">
     <meta name="description" content="디지바이스 만보기와 디지몬 도감 디지덱, 윈도우 데스크톱 펫 디지롬을 만나 보세요.">
     <link rel="icon" type="image/png" href="assets/logo.png">
     <link rel="stylesheet" href="assets/site.css">
@@ -21,13 +22,13 @@
     <main>
         <section class="hero">
             <div class="scene">
-                <div class="ground"><img id="pet" src="digimon/agumon/idle_01.png" alt="아구몬"></div>
+                <div class="ground"><canvas id="pet" data-sprite="18" data-id="agumon" width="72" height="72" role="img" aria-label="아구몬">아구몬</canvas></div>
                 <div class="switch"><button id="prev" aria-label="이전 디지몬">‹</button><span id="name"
                         aria-live="polite">아구몬</span><button id="next" aria-label="다음 디지몬">›</button><button id="play"
                         aria-label="동작 일시정지">Ⅱ</button></div>
             </div>
             <div class="wrap intro">
-                <div class="status"><b></b> 제작 중인 프로젝트</div>
+                <div class="status"><b></b> 개인용 프로젝트 · 제작 중</div>
                 <h1>걸을수록 자라는<br><em>나만의 디지몬</em></h1>
                 <p>걸음으로 파트너를 키우는 디지바이스 만보기부터<br>87종의 디지몬 도감과 데스크톱 펫까지.</p>
                 <div class="actions"><a class="btn primary" href="#device">프로젝트 둘러보기 <span>↓</span></a></div>
@@ -43,7 +44,7 @@
                 <div class="device-face">
                     <img src="assets/front.png" alt="주황색 디지바이스 만보기 정면">
                     <div class="lcd">
-                        <div class="meadow"><img src="digimon/agumon/idle_01.png" alt="원형 화면 안의 초원에 서 있는 아구몬"></div>
+                        <div class="meadow"><canvas data-sprite="18" data-id="agumon" width="72" height="72" role="img" aria-label="원형 화면 안의 초원에 서 있는 아구몬">원형 화면 안의 초원에 서 있는 아구몬</canvas></div>
                     </div>
                     <span class="measure horizontal">가로 79.2 mm</span>
                     <span class="measure vertical">세로 70.0 mm</span>
@@ -74,14 +75,10 @@
         </section>
         <section class="gallery">
             <h2>어떤 디지몬이 기다리고 있을까?</h2>
-            <div class="team"><img loading="lazy" src="digimon/agumon/idle_01.png" alt="아구몬"><img loading="lazy"
-                    src="digimon/gabumon/idle_01.png" alt="가부몬"><img loading="lazy" src="digimon/piyomon/idle_01.png"
-                    alt="피요몬"><img loading="lazy" src="digimon/tentomon/idle_01.png" alt="텐타몬"><img loading="lazy"
-                    src="digimon/palmon/idle_01.png" alt="팔몬"><img loading="lazy" src="digimon/gomamon/idle_01.png"
-                    alt="쉬라몬"><img loading="lazy" src="digimon/patamon/idle_01.png" alt="파닥몬"><img loading="lazy"
-                    src="digimon/plotmon/idle_01.png" alt="플롯트몬"></div><a class="btn" href="sprites.html">사용된 도트 87종 보기
+            <div class="team"><canvas data-sprite="18" data-id="agumon" width="72" height="72" role="img" aria-label="아구몬">아구몬</canvas><canvas data-sprite="19" data-id="gabumon" width="72" height="72" role="img" aria-label="가부몬">가부몬</canvas><canvas data-sprite="20" data-id="piyomon" width="72" height="72" role="img" aria-label="피요몬">피요몬</canvas><canvas data-sprite="21" data-id="tentomon" width="72" height="72" role="img" aria-label="텐타몬">텐타몬</canvas><canvas data-sprite="22" data-id="palmon" width="72" height="72" role="img" aria-label="팔몬">팔몬</canvas><canvas data-sprite="16" data-id="gomamon" width="72" height="72" role="img" aria-label="쉬라몬">쉬라몬</canvas><canvas data-sprite="23" data-id="patamon" width="72" height="72" role="img" aria-label="파닥몬">파닥몬</canvas><canvas data-sprite="17" data-id="plotmon" width="72" height="72" role="img" aria-label="플롯트몬">플롯트몬</canvas></div><a class="btn" href="sprites.html">사용된 도트 87종 보기
                 →</a>
         </section>
+        <script src="assets/preview.js"></script>
         <script src="assets/partner.js"></script>
     </main>
     <footer>
@@ -89,8 +86,12 @@
             <div class="links"><a href="./index.html">프로젝트 홈</a><a href="#catalog">디지몬 도감</a><a
                     href="./sprites.html">사용된 도트 목록</a><a href="./privacy.html">개인정보처리방침</a><a href="./terms.html">서비스
                     약관</a></div>
-            <p>문의 <a href="mailto:qmfhfl02@gmail.com">qmfhfl02@gmail.com</a></p>
-            <p>디지워크는 개인이 제작하는 비공식 팬 프로젝트입니다. 디지몬 관련 명칭과 캐릭터의 권리는 각 권리자에게 있습니다.</p>
+            <p>문의 및 삭제 요청 <a href="mailto:qmfhfl02@gmail.com">qmfhfl02@gmail.com</a></p>
+            <div class="credits">
+  <p>이 프로젝트는 개인이 취미로 만든 비상업적 팬 프로젝트입니다. 공식 권리사와 제휴하거나 후원받지 않으며, 앱과 기기는 개인용으로만 사용합니다.</p>
+  <p>디지몬 명칭과 캐릭터, 이미지에 대한 권리는 각 권리자에게 있습니다. 이 사이트에서는 앱이나 기기를 판매·배포하지 않습니다.</p>
+  <p class="rights"><a href="./sprites.html#sources">도트 출처 및 제작 정보</a> <a href="https://digimon.net/reference_ko/">디지몬 공식 도감 ↗</a> <span>©BANDAI</span> <span>©Akiyoshi Hongo, Toei Animation</span> <span>©Bandai Namco Entertainment Inc.</span></p>
+</div>
         </div>
     </footer>
 </body>

@@ -1,6 +1,0 @@
-타이거베스파몬 (궁극체)
-BE / Forest Guardians (133-15)
-idle_01.png / idle_02.png
-https://humulos.com/digimon/vbbe/list/
-idle_01.png https://humulos.com/digimon/images/dot/vbbe/tigervespa.gif
-idle_02.png https://humulos.com/digimon/images/dot/vbbe/frame2/tigervespa.gif

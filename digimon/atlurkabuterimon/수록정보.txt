@@ -1,7 +1,0 @@
-아트라캅테리몬 (완전체)
-BE / Forest Guardians
-idle_01.png / idle_02.png
-https://humulos.com/digimon/vbbe/special/
-https://humulos.com/digimon/vbbe/list/
-idle_01.png https://humulos.com/digimon/images/dot/vbbe/atlurkabuteri_r.gif
-idle_02.png https://humulos.com/digimon/images/dot/vbbe/frame2/atlurkabuteri_r.gif

@@ -28,14 +28,15 @@ td small{display:block;color:#a8bad1;font:13px/1.8 monospace;overflow-wrap:anywh
 td:nth-child(3){order:3;margin-top:12px;color:#c2cee0;font-size:14px;line-height:1.55;overflow-wrap:anywhere}
 td a{color:var(--mint);text-decoration:underline}
 td:last-child{order:1;display:grid;place-items:center;width:100%;background:radial-gradient(ellipse at 50% 75%,#1b5269,transparent 66%);margin-bottom:10px}
-.idle{display:grid;margin:-16px 0 16px}
-.idle a{grid-area:1/1;animation:idle 1s steps(1,end) infinite}
-.idle a+a{animation-delay:-.5s}
-.idle img{width:144px;height:144px;display:block;image-rendering:pixelated}
-@keyframes idle{0%,100%{visibility:visible}50%{visibility:hidden}}
-.paused .idle a{animation-play-state:paused}
+td canvas{display:block;margin:-16px 0 16px;width:144px;height:auto}
+.source{margin-top:8px;font-size:13px;color:#b7c8df}
+#sources{padding-bottom:56px;scroll-margin-top:125px}
+#sources h2{font-size:26px}
+#sources p,#sources li{font-size:16px;color:#ccd9ed;margin-bottom:12px}
+#sources ul{padding-left:20px}
+#sources a,.banner a{color:var(--mint);text-decoration:underline;text-underline-offset:4px}
 @media(max-width:740px){
-.banner{background-position:left center}
+.banner{background:linear-gradient(90deg,#071122ed,#0c203b9c),url(forest.png) center/cover}
 .banner .wrap{padding-block:32px}
 .banner p{font-size:14px}
 .filters input{flex:1 0 100%}
@@ -44,6 +45,6 @@ tbody{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 tr{padding:12px 6px 16px}
 td:nth-child(2){font-size:16px}
 td:nth-child(3),td small{font-size:12px}
-.idle img{width:min(144px,38vw);height:auto}
+td canvas{width:min(144px,38vw)}
 }
 

@@ -63,7 +63,7 @@ figure img{width:100%;border-radius:18px;display:block}
 /* 1329 × 1183 원본에서 화면 중심은 (648, 581), 가로 지름은 480px */
 .lcd{position:absolute;left:48.76%;top:49.11%;transform:translate(-50%,-50%);width:36.11%;aspect-ratio:1;border-radius:50%;background:#000 url(ring.svg) center/100%;display:grid;place-items:center;overflow:hidden}
 .meadow{width:71.33%;aspect-ratio:1;background:url(meadow.png) center/cover;overflow:hidden;outline:1px solid #08090a}
-.meadow img{border-radius:0;image-rendering:pixelated;transform:translateY(-9%) scale(.82)}
+.meadow canvas{display:block;width:100%;height:auto;transform:translateY(-9%) scale(.82)}
 figure a{display:block;cursor:zoom-in}
 .phones{display:flex;justify-content:center;gap:5%}
 .phones a{width:min(46%,216px)}
@@ -76,11 +76,16 @@ figure a{display:block;cursor:zoom-in}
 .feature .btn{display:inline-flex;margin-top:26px}
 .gallery{text-align:center;padding:72px 5%;background:#0d2037}
 .team{display:grid;grid-template-columns:repeat(8,1fr);max-width:880px;margin:0 auto 42px}
-.team img{width:100%;image-rendering:pixelated}
+.team canvas{width:100%;height:auto}
+canvas[data-sprite]{image-rendering:pixelated;user-select:none;-webkit-touch-callout:none}
 .gallery .btn{display:inline-flex}
 footer{padding:44px 0}
 .links{gap:12px 28px;flex-wrap:wrap;font-size:15px;font-weight:bold}
 footer p{margin-top:18px;font-size:14px}
+.credits{margin-top:24px;padding-top:20px;border-top:1px solid #ffffff24}
+.credits p{margin:0 0 5px}
+.credits .rights{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:14px;font-size:13px;letter-spacing:0}
+.rights a{color:var(--mint)}
 article{padding:70px 7%;min-height:72vh}
 .copy{max-width:720px;margin:auto}
 .copy h1{font-size:clamp(32px,5vw,48px)}

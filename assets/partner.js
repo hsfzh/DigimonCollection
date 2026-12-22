@@ -18,7 +18,7 @@ const toggle = document.querySelector('#play');
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
 let current = 0, frame = 1, timer;
 function draw() {
-  const { id, feet, soles } = partners[current];
+  const { feet, soles } = partners[current];
   const [left, right] = feet[frame - 1] ?? feet[0];
   const center = (left + right) / 2;
   const baseline = soles ? soles.reduce((sum, y) => sum + y, 0) / soles.length : 68;
@@ -26,11 +26,14 @@ function draw() {
   pet.style.top = (72 - baseline) / 72 * 100 + '%';
   ground.style.setProperty('--shadow-height', soles ? '12.5%' : '5%');
   ground.style.setProperty('--foot-width', (right - left) / 72 * 100 + '%');
-  pet.src = 'digimon/' + id + '/idle_0' + frame + '.png';
+  spritePreview.draw(pet, frame);
 }
 function select(step) {
   current = (current + step + partners.length) % partners.length;
-  document.querySelector('#name').textContent = pet.alt = partners[current].name;
+  document.querySelector('#name').textContent = partners[current].name;
+  pet.setAttribute('aria-label', partners[current].name);
+  pet.dataset.id = partners[current].id;
+  pet.dataset.sprite = document.querySelector('.team [data-id="' + pet.dataset.id + '"]').dataset.sprite;
   frame = 1;
   draw();
 }

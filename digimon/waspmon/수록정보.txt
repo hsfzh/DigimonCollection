@@ -1,6 +1,0 @@
-와스프몬 (성숙기)
-BE / Forest Guardians (133-07)
-idle_01.png / idle_02.png
-https://humulos.com/digimon/vbbe/list/
-idle_01.png https://humulos.com/digimon/images/dot/vbbe/wasp.gif
-idle_02.png https://humulos.com/digimon/images/dot/vbbe/frame2/wasp.gif
